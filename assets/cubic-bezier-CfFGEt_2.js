@@ -1,0 +1,1 @@
+import{n as b}from"./react-Cec4Vf8L.js";const o=(n,i,r)=>(((1-3*r+3*i)*n+(3*r-6*i))*n+3*i)*n,a=1e-7,f=12;function l(n,i,r,c,s){let e,t,u=0;do t=i+(r-i)/2,e=o(t,c,s)-n,e>0?r=t:i=t;while(Math.abs(e)>a&&++u<f);return t}function d(n,i,r,c){if(n===i&&r===c)return b;const s=e=>l(e,0,1,n,r);return e=>e===0||e===1?e:o(s(e),i,c)}export{d as c};

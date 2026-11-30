@@ -1,0 +1,1 @@
+import{j as e,e as r,g as n}from"./index-CZm0iJQ4.js";function i({className:a,...s}){return e.jsx(r,{"data-slot":"spinner",role:"status","aria-label":"加载中",className:n("size-4 animate-spin",a),...s})}export{i as S};

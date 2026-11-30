@@ -1,0 +1,1 @@
+import{j as l,g as n}from"./index-CZm0iJQ4.js";const e={narrow:"max-w-3xl",default:"max-w-5xl",wide:"max-w-6xl",full:"max-w-none"};function s({size:a="default",className:t,...x}){return l.jsx("div",{"data-slot":"page-container",className:n("mx-auto w-full px-4 py-6 sm:px-6 lg:px-8 lg:py-8",e[a],t),...x})}export{s as P};

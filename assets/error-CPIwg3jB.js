@@ -1,0 +1,1 @@
+function o(n){return typeof n=="object"&&n!==null&&"body"in n?n.body:void 0}function t(n){return n instanceof Error||typeof n=="object"&&n!==null&&"message"in n?n.message:String(n)}export{o as a,t as e};
